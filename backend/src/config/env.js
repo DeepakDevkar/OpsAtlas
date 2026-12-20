@@ -1,6 +1,9 @@
 import dotenv from 'dotenv';
+import { dirname, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
 
-dotenv.config();
+const repositoryRoot = resolve(dirname(fileURLToPath(import.meta.url)), '../../../');
+dotenv.config({ path: resolve(repositoryRoot, '.env') });
 
 export function getEnv() {
   const port = Number(process.env.PORT || 5000);

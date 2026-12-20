@@ -10,10 +10,12 @@
     "build": "npm run build --workspace frontend",
     "lint": "npm run lint --workspace frontend && npm run lint --workspace backend",
     "format": "prettier --write \"**/*.{js,jsx,json,css,md,yml,yaml}\"",
+    "seed:dev": "npm run seed:dev --workspace backend",
     "verify:foundation": "npm run lint && npm run build && npm run test --workspace backend",
     "verify:auth": "npm run lint && npm run build && npm run test:auth --workspace backend",
     "verify:knowledge": "npm run lint && npm run build && npm run test:knowledge --workspace backend",
-    "verify:handovers": "npm run lint && npm run build && npm run test:handovers --workspace backend"
+    "verify:handovers": "npm run lint && npm run build && npm run test:handovers --workspace backend",
+    "verify:acceptance": "npm run lint && npm run build && npm run test --workspace frontend && npm run test --workspace backend"
   },
   "devDependencies": {
     "concurrently": "^9.1.2",
