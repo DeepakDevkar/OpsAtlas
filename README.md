@@ -1,264 +1,185 @@
-# ⚡ OpsAtlas
-### Engineering Knowledge & Operations Handover Platform
-
-**Centralize engineering knowledge. Manage service ownership. Simplify operational handovers.**
-
-OpsAtlas is a full-stack MERN application designed to help engineering and DevOps teams organize technical knowledge, manage application services, maintain operational runbooks, and transfer responsibilities between engineers.
-
-It provides a centralized workspace where teams can manage services, publish versioned technical documentation, track handover activities, and maintain an auditable history of operational changes.
-
-<p align="center">
-
-  ![JavaScript](https://img.shields.io/badge/JavaScript-ES2023-yellow?style=for-the-badge&logo=javascript&logoColor=black)
-  ![React](https://img.shields.io/badge/React-18%2B-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-  ![Node.js](https://img.shields.io/badge/Node.js-20%2B-339933?style=for-the-badge&logo=node.js&logoColor=white)
-  ![Express](https://img.shields.io/badge/Express.js-Backend-black?style=for-the-badge&logo=express)
-  ![MongoDB](https://img.shields.io/badge/MongoDB-Database-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-
-</p>
-
-<p align="center">
-
-  ![Vite](https://img.shields.io/badge/Vite-Frontend-646CFF?style=flat-square&logo=vite&logoColor=white)
-  ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-Styling-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-  ![GitHub](https://img.shields.io/badge/GitHub-Version_Control-181717?style=flat-square&logo=github)
-  ![License](https://img.shields.io/badge/Project-Assessment%20Prototype-blue?style=flat-square)
-
-</p>
+<div align="center">
+  <h1>⚡ OpsAtlas</h1>
+  <h3>Engineering Knowledge &amp; Operations Handover Platform</h3>
+  <p><strong>Centralize engineering knowledge. Make service ownership visible. Make operational handovers accountable.</strong></p>
+  <p>
+    <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-MERN-yellow?logo=javascript&logoColor=black">
+    <img alt="React" src="https://img.shields.io/badge/React-Vite-61DAFB?logo=react&logoColor=black">
+    <img alt="Node.js" src="https://img.shields.io/badge/Node.js-20%2B-339933?logo=node.js&logoColor=white">
+    <img alt="Express" src="https://img.shields.io/badge/Express-REST%20API-000000?logo=express">
+    <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-Mongoose-47A248?logo=mongodb&logoColor=white">
+  </p>
+  <p>
+    <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-UI-06B6D4?logo=tailwindcss&logoColor=white">
+    <img alt="Testing" src="https://img.shields.io/badge/Tests-Vitest%20%7C%20Supertest-6E9F18">
+    <img alt="Architecture" src="https://img.shields.io/badge/Architecture-Modular%20Monolith-5965F2">
+    <img alt="Assessment" src="https://img.shields.io/badge/Project-Technical%20Assessment-blue">
+  </p>
+  <p>
+    <a href="docs/demo/OpsAtlas2.mp4"><strong>▶ Watch the application demonstration</strong></a>
+    &nbsp;·&nbsp;
+    <a href="docs/architecture.md">Architecture</a>
+    &nbsp;·&nbsp;
+    <a href="docs/api.md">API documentation</a>
+  </p>
+</div>
 
 ---
 
-## 📸 Application Preview
+## Overview
 
-> Add your actual application screenshots in the `docs/screenshots/` directory and update the image paths below.
+OpsAtlas is a fictional engineering knowledge and operations handover platform built as a JavaScript MERN modular monolith. It provides a shared workspace for teams to register engineering services, document operational procedures, maintain versioned runbooks, and transfer responsibilities between outgoing and incoming engineers.
 
-### Dashboard
+The project focuses on three operational needs:
 
-<!-- Replace with your actual dashboard screenshot -->
+- **Knowledge continuity:** technical guidance and runbooks remain organized, searchable, and versioned.
+- **Service ownership:** teams can see which services exist and who is responsible for them.
+- **Accountable handovers:** responsibility transfers include actionable checklist items and an acknowledgment from the designated incoming engineer.
 
-![OpsAtlas Dashboard](docs/screenshots/dashboard.png)
+OpsAtlas is an independent assessment prototype. It is not an official Frigga Cloud product and does not connect to Frigga's internal systems or customer infrastructure.
 
-### Engineering Knowledge & Service Management
+## Application Screenshots
 
-![Service Registry](docs/screenshots/service-registry.png)
+The screenshots below are still frames extracted from the supplied `OpsAtlas2.mp4` demonstration recording. They show the application UI using fictional Northstar Engineering demo data. The lower video-caption strip has been trimmed from the stills to keep the interface clear.
 
-### Operational Handovers
+### Sign-in and product introduction
 
-![Operational Handovers](docs/screenshots/handovers.png)
+![OpsAtlas login and product introduction](docs/screenshots/01-login-and-introduction.jpg)
 
----
+### Team workspace and role management
 
-## 🎯 Problem Statement
+![OpsAtlas team workspace](docs/screenshots/02-team-workspace.jpg)
 
-Engineering teams working with multiple applications, services, and infrastructure environments often struggle to keep technical information organized and accessible.
+### Operational readiness dashboard
 
-Important knowledge about service ownership, troubleshooting procedures, operational responsibilities, and ongoing activities can become scattered across different documents and communication channels.
+![OpsAtlas operational readiness dashboard](docs/screenshots/03-operational-readiness-dashboard.jpg)
 
-This can create difficulties when:
+The dashboard brings together service counts, published documentation, runbooks requiring review, pending acknowledgments, service ownership coverage, documentation coverage, and service lifecycle information.
 
-- Engineers take responsibility for existing services.
-- Technical knowledge needs to be shared between team members.
-- Operational procedures need to be documented.
-- Responsibilities are transferred between outgoing and incoming engineers.
-- Teams need to understand previous operational activities.
+### Service registry
 
-## 💡 Our Solution
+![OpsAtlas service registry](docs/screenshots/04-service-registry.jpg)
 
-OpsAtlas provides a centralized engineering operations workspace that enables teams to:
+### Runbook editor with Markdown preview
 
-- Maintain a structured service registry.
-- Organize technical knowledge and runbooks.
-- Publish and maintain document revision history.
-- Manage engineer-to-engineer handovers.
-- Track operational action items.
-- Record handover acknowledgments.
-- Maintain an auditable history of important activities.
+![OpsAtlas runbook editor and live preview](docs/screenshots/05-runbook-editor-live-preview.jpg)
 
-**The primary objective is to improve engineering knowledge accessibility, service ownership, and operational continuity.**
+### Published runbook and revision history
 
----
+![OpsAtlas published runbook](docs/screenshots/06-published-runbook-and-revisions.jpg)
 
-# ✨ Key Features
+### Operational handover checklist
 
-## 1. 🔐 Authentication & Team Management
+![OpsAtlas handover checklist](docs/screenshots/07-handover-checklist.jpg)
 
-Secure authentication and team-based access control.
+### Audit activity
 
-- User registration and login.
-- Password hashing using bcrypt.
-- JWT-based authentication.
-- HTTP-only authentication cookies.
-- Protected routes.
+![OpsAtlas audit activity](docs/screenshots/08-audit-activity.jpg)
+
+### Recently updated knowledge and handovers
+
+![OpsAtlas recent knowledge and handovers](docs/screenshots/09-recent-handovers-and-knowledge.jpg)
+
+## Demonstration Video
+
+The included demonstration recording is approximately 3 minutes and 4 seconds long, in 1280 × 720 landscape format.
+
+**[▶ Watch OpsAtlas2.mp4](docs/demo/OpsAtlas2.mp4)**
+
+The recording presents the product introduction, team workspace, operational readiness dashboard, service registry, runbook authoring and published knowledge, handover checklist, and audit activity. The current recording does not show a complete recipient sign-in and acknowledgment click-through; recipient-only acknowledgment is part of the implemented workflow and automated backend verification described below.
+
+## Core Features
+
+### 1. Authentication and team workspace
+
+- User registration and sign-in.
+- Password hashing with bcrypt.
+- JWT-based authentication using HTTP-only cookies.
 - Team creation and membership management.
-- Role-based access control.
-- Backend-enforced team data isolation.
+- Team-scoped authorization enforced by the backend.
+- Three roles: `OWNER`, `EDITOR`, and `VIEWER`.
 
-## 2. 🏢 Service Registry
+### 2. Service registry
 
-Maintain a centralized inventory of engineering services.
-
-- Register new services.
-- View and update service information.
-- Assign service owners.
-- Maintain technology information.
-- Track service lifecycle status.
-- Associate services with operational documentation.
+- Register, view, update, and manage engineering services.
+- Store descriptions, technology information, lifecycle status, and service owners.
+- Associate operational knowledge with relevant services.
 - Search and filter service records.
 
-## 3. 📚 Engineering Knowledge & Runbooks
+### 3. Engineering knowledge and runbooks
 
-Organize technical documentation and troubleshooting procedures.
+- Create technical knowledge items and operational runbooks.
+- Support draft and published documents.
+- Author content using Markdown with a preview workflow.
+- Associate knowledge with a service.
+- Search and browse documentation.
+- Preserve document revision history.
+- Track review state and review information where supported by the application.
 
-- Create technical knowledge documents.
-- Develop operational runbooks.
-- Associate documentation with services.
-- Save drafts and publish documents.
-- Search and browse engineering knowledge.
-- Organize documentation using tags and categories.
-- Maintain immutable revision history.
-- Track document authorship and updates.
+### 4. Operational handovers
 
-## 4. 🔄 Operational Handover Management
+- Create handovers for a team or service.
+- Identify the outgoing engineer (`fromUserId`) and incoming engineer (`toUserId`).
+- Validate that both participants are active members of the same authorized team.
+- Add checklist/action items, owners, priorities, due dates, and linked runbooks.
+- Track draft, published, and closed handover states.
+- Restrict acknowledgment to the designated incoming engineer.
+- Record acknowledgment and the corresponding audit event.
 
-Simplify responsibility transfers between engineers.
+### 5. Audit activity
 
-- Create operational handovers.
-- Select outgoing and incoming engineers.
-- Associate handovers with services.
-- Record transfer summaries and operational notes.
-- Create actionable handover checklists.
-- Assign responsible engineers and due dates.
-- Link relevant runbooks.
-- Track handover status.
-- Record incoming engineer acknowledgments.
+- Record important operational actions and resource changes.
+- Associate events with the team and acting user.
+- Maintain a queryable activity history.
+- Avoid storing passwords, tokens, or credential values in audit metadata.
 
-**Acknowledgment is restricted to the designated incoming engineer and validated by the backend.**
+### 6. Operational readiness dashboard
 
-## 5. 📋 Handover Action Items
+- Summarize service and documentation counts.
+- Show service ownership and documentation coverage.
+- Highlight runbooks requiring review.
+- Show handover and acknowledgment status.
+- Monitor handover checklist progress and operational attention items.
 
-Make operational responsibilities trackable.
+## Technology Stack
 
-- Create action items.
-- Add descriptions and priorities.
-- Assign responsible team members.
-- Set due dates.
-- Track progress and completion.
-- Link relevant knowledge documents.
+| Layer | Technology | Purpose |
+|---|---|---|
+| Frontend | React, Vite, JavaScript | Browser application and UI |
+| Styling | Tailwind CSS | Responsive interface styling |
+| Routing | React Router | Client-side navigation |
+| API client | Axios | Frontend-to-backend HTTP requests |
+| Backend | Node.js, Express.js | REST API and application logic |
+| Database | MongoDB | Persistent application data |
+| ODM | Mongoose | MongoDB schemas, references, and validation |
+| Authentication | JWT, bcrypt | Authentication and password hashing |
+| Security middleware | Helmet, CORS, rate limiting, validation | API hardening and request checks |
+| Testing | Vitest, Supertest, React Testing Library | Frontend and backend verification |
+| AI-assisted development | CodeZero, GitHub Copilot | Planning and development assistance |
+| Version control | Git, GitHub | Source control and submission |
 
-## 6. 📝 Audit History
+## Architecture
 
-Maintain visibility into important operational activities.
+OpsAtlas uses a modular monolith with two workspaces in one repository: a React frontend and an Express backend. The frontend communicates with the backend through JSON REST APIs. The backend validates requests, authenticates users, enforces team membership and role permissions, and uses Mongoose to access MongoDB.
 
-- Track who performed an action.
-- Record resource changes.
-- Maintain timestamps.
-- Record important handover activities.
-- View historical operational events.
-
-## 7. 📊 Dashboard
-
-Provide an overview of engineering operations.
-
-- Service information.
-- Engineering knowledge records.
-- Operational handover information.
-- Important activity history.
-- Relevant operational status indicators.
-
----
-
-# 👥 User Roles & Permissions
-
-OpsAtlas supports three team roles.
-
-| Capability | OWNER | EDITOR | VIEWER |
-|---|:---:|:---:|:---:|
-| View team information | ✅ | ✅ | ✅ |
-| View services | ✅ | ✅ | ✅ |
-| Create services | ✅ | ✅ | ❌ |
-| Edit services | ✅ | ✅ | ❌ |
-| Manage knowledge | ✅ | ✅ | ❌ |
-| Publish runbooks | ✅ | ✅ | ❌ |
-| Create handovers | ✅ | ✅ | ❌ |
-| Manage handover items | ✅ | ✅ | ❌ |
-| Acknowledge assigned handovers | ✅* | ✅* | ✅* |
-| Manage team membership | ✅ | ❌ | ❌ |
-| Change team roles | ✅ | ❌ | ❌ |
-| View administrative audit history | ✅ | ❌ | ❌ |
-
-*Acknowledgment is permitted only when the authenticated user is the designated incoming engineer.*
-
-All permissions are checked by the backend, not just by frontend controls.
-
----
-
-# 🛠️ Technology Stack
-
-OpsAtlas is developed using the MERN stack.
-
-| Layer | Technologies |
-|---|---|
-| Frontend | React.js, Vite, JavaScript |
-| Styling | Tailwind CSS |
-| Routing | React Router |
-| API Integration | Axios |
-| Backend | Node.js, Express.js |
-| Database | MongoDB Atlas |
-| ODM | Mongoose |
-| Authentication | JWT, bcrypt |
-| Security | Helmet, CORS, request validation, rate limiting |
-| Testing | Vitest, Supertest, React Testing Library |
-| Version Control | Git, GitHub |
-| AI Development | CodeZero, GitHub Copilot |
-
----
-
-# 🏗️ Application Architecture
-
-OpsAtlas follows a modular monolithic architecture with separate frontend and backend workspaces.
-
-```text
-                 ┌─────────────────────────┐
-                 │       OPSATLAS          │
-                 │     React Frontend      │
-                 └────────────┬────────────┘
-                              │
-                         Axios / REST
-                              │
-                 ┌────────────▼────────────┐
-                 │    Express.js API       │
-                 │                         │
-                 │ Authentication          │
-                 │ Authorization           │
-                 │ Validation              │
-                 │ Controllers             │
-                 │ Business Services       │
-                 └────────────┬────────────┘
-                              │
-                         Mongoose
-                              │
-                 ┌────────────▼────────────┐
-                 │       MongoDB            │
-                 │                         │
-                 │ Users                   │
-                 │ Teams                   │
-                 │ Services                │
-                 │ Knowledge Items         │
-                 │ Knowledge Revisions     │
-                 │ Handovers               │
-                 │ Handover Items          │
-                 │ Acknowledgments         │
-                 │ Audit Events            │
-                 └─────────────────────────┘
+```mermaid
+flowchart TD
+    U[Team member in browser] --> W[React + Vite frontend]
+    W -->|Axios / JSON REST| A[Express API]
+    A --> M[Authentication and authorization middleware]
+    M --> C[Controllers and domain services]
+    C --> V[Request validation and business rules]
+    V --> D[Mongoose models]
+    D --> DB[(MongoDB)]
+    C --> AU[Audit event recording]
+    AU --> DB
 ```
 
-## 📂 Project Structure
+### Repository structure
 
 ```text
 OpsAtlas/
-│
 ├── frontend/
-│   ├── public/
 │   ├── src/
 │   │   ├── app/
 │   │   ├── features/
@@ -270,7 +191,6 @@ OpsAtlas/
 │   │   ├── components/
 │   │   └── lib/
 │   └── package.json
-│
 ├── backend/
 │   ├── src/
 │   │   ├── config/
@@ -285,95 +205,82 @@ OpsAtlas/
 │   ├── scripts/
 │   │   └── seed.js
 │   └── package.json
-│
 ├── docs/
 │   ├── screenshots/
+│   ├── demo/
 │   ├── architecture.md
 │   ├── database-schema.md
 │   ├── api.md
 │   ├── testing.md
 │   └── codezero-development-log.md
-│
 ├── .env.example
 ├── .gitignore
 ├── package.json
-├── package-lock.json
 └── README.md
 ```
 
----
+## Data Model
 
-# 🗄️ Database Design
+The application uses the following MongoDB collections:
 
-OpsAtlas uses MongoDB with Mongoose for document modeling and database operations.
-
-| Collection | Purpose |
+| Collection | Responsibility |
 |---|---|
-| `users` | User accounts and authentication information |
+| `users` | User identity and authentication data |
 | `teams` | Team workspaces |
-| `teamMemberships` | User roles and team membership |
-| `services` | Engineering service information |
-| `knowledgeItems` | Technical documents and runbooks |
-| `knowledgeRevisions` | Immutable document revision history |
+| `teamMemberships` | User-to-team membership and role |
+| `services` | Engineering service records and owners |
+| `knowledgeItems` | Runbooks and other engineering documents |
+| `knowledgeRevisions` | Immutable knowledge revision snapshots |
 | `handovers` | Operational responsibility transfers |
-| `handoverItems` | Handover action items |
-| `handoverAcknowledgments` | Incoming engineer acknowledgments |
-| `auditEvents` | Operational audit history |
+| `handoverItems` | Checklist and actionable handover work |
+| `handoverAcknowledgments` | Incoming engineer acknowledgment records |
+| `auditEvents` | Operational and security-relevant activity history |
 
-### Important Relationships
+All resource access must be validated against the authenticated user's active team membership. The backend must also validate parent-child relationships to prevent cross-team references.
 
-```text
-Team
- ├── Team Memberships
- ├── Services
- │    └── Knowledge Items
- │         └── Knowledge Revisions
- │
- ├── Handovers
- │    ├── Outgoing Engineer
- │    ├── Incoming Engineer
- │    ├── Handover Items
- │    └── Acknowledgments
- │
- └── Audit Events
-```
+## Roles and Permissions
 
-Detailed database documentation:
+| Capability | OWNER | EDITOR | VIEWER |
+|---|:---:|:---:|:---:|
+| View team resources | ✓ | ✓ | ✓ |
+| Manage team membership and roles | ✓ | — | — |
+| Create and update services | ✓ | ✓ | — |
+| Create and update knowledge/runbooks | ✓ | ✓ | — |
+| Publish knowledge | ✓ | ✓ | — |
+| Create and manage handovers | ✓ | ✓ | — |
+| View published handovers | ✓ | ✓ | ✓ |
+| Acknowledge a handover when designated as its incoming engineer | ✓* | ✓* | ✓* |
+| View administrative audit history | ✓ | — | — |
 
-[📖 Database Schema](docs/database-schema.md)
+`*` Acknowledgment is permitted only when the authenticated user matches the handover's designated `toUserId`. Backend authorization is authoritative; hiding a button in the frontend is not sufficient security.
 
----
+## Getting Started
 
-# 🚀 Getting Started
+### Prerequisites
 
-Follow these instructions to run OpsAtlas locally.
+- Node.js 20 or newer.
+- npm.
+- MongoDB Atlas or a local MongoDB replica set for development.
+- Git.
 
-## Prerequisites
+The automated backend integration tests use an in-memory MongoDB replica set. A live Atlas deployment must be configured and verified separately.
 
-Install the following:
-
-- [Node.js 20 or newer](https://nodejs.org/)
-- [npm](https://www.npmjs.com/)
-- [MongoDB Atlas](https://www.mongodb.com/atlas) or a local MongoDB replica set
-- [Git](https://git-scm.com/)
-
-## 1. Clone the Repository
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/DeepakDevkar/OpsAtlas.git
-
 cd OpsAtlas
 ```
 
-## 2. Install Dependencies
+### 2. Install dependencies
 
 ```bash
 npm install
 ```
 
-## 3. Configure Environment Variables
+### 3. Configure environment variables
 
-Create your `.env` file from the example:
+Create the local environment file from the example.
 
 **PowerShell:**
 
@@ -381,42 +288,58 @@ Create your `.env` file from the example:
 Copy-Item .env.example .env
 ```
 
-Configure the following required values using the variable names defined in `.env.example`:
+Set at least:
 
 | Variable | Description |
 |---|---|
-| `MONGODB_URI` | Development MongoDB connection URI |
+| `MONGODB_URI` | Connection string for an isolated development database |
 | `JWT_SECRET` | Private random secret of at least 32 characters |
 
-Use a development-only database. Its database name must include a supported development marker such as `dev`, `local`, `test`, or `demo`.
+Follow `.env.example` and `docs/testing.md` for any additional variables required by the current checkout. Use a database name containing a development marker such as `dev`, `development`, `local`, `test`, or `demo`.
 
-Never commit `.env` or expose database credentials.
+**Never commit `.env`, database credentials, JWT secrets, or production configuration.**
 
-## 4. Start the Application
+### 4. Start the application
 
 ```bash
 npm run dev
 ```
 
-The application runs at:
-
-| Component | URL |
+| Component | Local URL |
 |---|---|
-| Frontend | http://localhost:5173 |
-| Backend API | http://localhost:5000 |
-| Health Check | http://localhost:5000/api/health |
+| React frontend | `http://localhost:5173` |
+| Express API | `http://localhost:5000` |
+| Health check | `http://localhost:5000/api/health` |
 
-Open the frontend URL in your browser to access OpsAtlas.
+Open the frontend URL in your browser.
 
----
+## Fictional Development Demo Data
 
-# 🧪 Demo Environment
+The project includes a development-only seed script that creates fictional Northstar Engineering records. Run it only against a dedicated development database.
 
-OpsAtlas provides fictional development data to demonstrate its features.
+The seed script requires all of the following safeguards:
 
-**Important:** Demo accounts must only be used in an isolated development environment.
+- `NODE_ENV=development`.
+- `OPSATLAS_SEED_DEMO=true` for the seed command.
+- The MongoDB database name contains an allowed development marker (`dev`, `development`, `local`, `test`, or `demo`).
+- `OPSATLAS_DEMO_SEED_HOST` exactly matches the host in `MONGODB_URI`.
+- The target is not a production database.
 
-## Demo Accounts
+Set `OPSATLAS_DEMO_SEED_HOST` in `.env` to the exact development host. For a local MongoDB instance, this may be `127.0.0.1`; for Atlas, use the exact hostname from the development URI.
+
+**PowerShell:**
+
+```powershell
+$env:OPSATLAS_SEED_DEMO = "true"
+npm run seed:dev
+Remove-Item Env:\OPSATLAS_SEED_DEMO
+```
+
+The seed script is designed to be idempotent, marks its own records, refuses to overwrite unrelated records, and refuses production execution. Never allowlist a production host.
+
+### Demo accounts
+
+These are fictional assessment credentials for an isolated local development database only.
 
 | Role | Email | Password |
 |---|---|---|
@@ -425,239 +348,79 @@ OpsAtlas provides fictional development data to demonstrate its features.
 | VIEWER | `viewer1@opsatlas-demo.test` | `DemoViewer1!2026` |
 | VIEWER | `viewer2@opsatlas-demo.test` | `DemoViewer2!2026` |
 
-These are fictional assessment credentials, not production accounts.
+Do not use these accounts on a shared or production environment. Remove or rotate seeded accounts before exposing any shared deployment.
 
-## Seed Demo Data
+## Verification and Testing
 
-The seed script is intentionally restricted.
-
-It requires:
-
-- `NODE_ENV=development`.
-- `OPSATLAS_SEED_DEMO=true`.
-- A development-marked database name.
-- An exact match between `OPSATLAS_DEMO_SEED_HOST` and the MongoDB URI host.
-
-Configure the exact development host in `.env`.
-
-**PowerShell:**
-
-```powershell
-$env:OPSATLAS_SEED_DEMO = "true"
-
-npm run seed:dev
-
-Remove-Item Env:\OPSATLAS_SEED_DEMO
-```
-
-The seed process:
-
-- Creates fictional Northstar Engineering data.
-- Is idempotent and safe to rerun under its documented restrictions.
-- Marks records created by the seed.
-- Refuses to overwrite unrelated records.
-- Refuses production execution.
-
-Never allowlist a production database host.
-
----
-
-# 🔌 API Documentation
-
-OpsAtlas exposes REST APIs under:
-
-```text
-/api/v1
-```
-
-Main API modules include:
-
-| Module | Functionality |
-|---|---|
-| Authentication | Registration, login, logout and session management |
-| Teams | Team workspace and membership management |
-| Services | Service registration and management |
-| Knowledge | Runbook creation, editing and publishing |
-| Revisions | Technical document history |
-| Handovers | Operational responsibility transfers |
-| Handover Items | Action item management |
-| Acknowledgments | Incoming engineer confirmation |
-| Audit | Operational activity history |
-| Dashboard | Team operational overview |
-
-For complete routes, methods, request examples and response details:
-
-[📖 REST API Documentation](docs/api.md)
-
----
-
-# 🔐 Security Practices
-
-Security is an important part of the OpsAtlas implementation.
-
-The application includes:
-
-- bcrypt password hashing.
-- JWT-based authentication.
-- HTTP-only cookies.
-- Protected application routes.
-- Backend role-based authorization.
-- Team-scoped data access validation.
-- Request validation.
-- Secure error handling.
-- Helmet security headers.
-- CORS configuration.
-- Authentication rate limiting.
-- Safe audit metadata.
-- Markdown sanitization.
-- Development-only seed safeguards.
-
-Cloud provider credentials and real customer production secrets are not stored in OpsAtlas.
-
----
-
-# ✅ Testing & Quality Assurance
-
-OpsAtlas includes automated backend and frontend tests.
-
-## Run Complete Acceptance Tests
+Run the full acceptance verification:
 
 ```bash
 npm run verify:acceptance
 ```
 
-## Run Production Build
+Build the frontend production bundle:
 
 ```bash
 npm run build
 ```
 
-## Phase-Specific Verification
+Phase-specific verification commands:
 
 ```bash
 npm run verify:foundation
-
 npm run verify:auth
-
 npm run verify:knowledge
-
 npm run verify:handovers
-
 npm run verify:acceptance
 ```
 
-Testing covers:
+The latest reported Phase 5 verification run passed linting, the production build, 8 frontend tests, and 17 backend tests. It also passed the separate build and `git diff --check` commands. Test results should be rerun against the exact commit being submitted.
 
-- Authentication and session management.
-- Role-based access control.
-- Cross-team data isolation.
-- Service CRUD operations.
-- Runbook publishing and search.
-- Knowledge revision history.
-- Handover creation and lifecycle.
-- Incoming engineer acknowledgment.
-- Audit event generation.
-- Frontend interactions and validation.
+### Test coverage and verification boundaries
 
-**Testing note:** Automated checks include frontend tests using jsdom and mocked API transport, and backend tests using an isolated in-memory MongoDB replica set. They do not by themselves establish successful live Atlas deployment or full real-browser end-to-end testing.
+- Backend workflow and API checks use a disposable in-memory MongoDB replica set.
+- Frontend interaction tests use jsdom and mocked API transport; they are not full browser automation tests.
+- The reported automated tests do not establish a successful live MongoDB Atlas connection. Configure and verify a separate development Atlas database before relying on that environment.
+- The demo seed script has development-target safeguards and should be tested only against disposable development data.
 
-For detailed testing instructions:
+See [`docs/testing.md`](docs/testing.md) for detailed instructions.
 
-[📖 Testing Documentation](docs/testing.md)
+## Security and Known Limitations
 
----
+- Team access and role checks are enforced on the backend; frontend visibility is not treated as an authorization boundary.
+- Passwords are hashed; authentication credentials are carried using HTTP-only cookies.
+- Markdown is sanitized before rendering.
+- Cloud provider credentials and real customer production data are not part of the demo dataset.
+- SSO, direct cloud-provider integrations, real-time collaboration, external notifications, and an AI troubleshooting assistant are outside the current MVP scope.
+- The previous build reported a Vite advisory warning that the main JavaScript bundle exceeded the 500 kB advisory threshold. This is a performance optimization opportunity, not by itself a build failure.
+- A previous dependency installation reported 9 npm advisories (3 moderate and 6 critical). Re-run `npm audit` against the current lockfile and resolve or document all findings before deploying or presenting the project as production-ready. Do not assume this earlier audit status has changed without a new scan.
 
-# 🤖 AI-Assisted Development – CodeZero
+## AI-Assisted Development — CodeZero
 
-OpsAtlas was developed with CodeZero, the AI development extension specified in the technical assessment.
+CodeZero was the AI development tool required by the technical assessment. It was used during repository analysis, architecture planning, implementation assistance, debugging, and testing workflows, alongside independent code review and verification.
 
-CodeZero was used as part of the software development workflow for:
+The project includes [`docs/codezero-development-log.md`](docs/codezero-development-log.md). That log should record 3–5 actual development activities, the prompts used, how the suggestions were checked, and the final outcome. Only document work that was genuinely performed and verified.
 
-1. Repository analysis and application architecture planning.
-2. Backend API and authentication implementation assistance.
-3. MongoDB schema and database integration assistance.
-4. Frontend component development and integration.
-5. Debugging, testing and code quality improvements.
+## Documentation
 
-Development changes were independently reviewed and verified through application testing and implementation checks.
+- [Architecture](docs/architecture.md)
+- [Database schema and relationships](docs/database-schema.md)
+- [REST API](docs/api.md)
+- [Testing guide](docs/testing.md)
+- [CodeZero development log](docs/codezero-development-log.md)
 
-The CodeZero development log documents the actual prompts, assistance received, independent verification and final outcomes.
+## Project Information
 
-[📖 CodeZero Development Log](docs/codezero-development-log.md)
-
----
-
-# 🎥 Application Demonstration
-
-A demonstration video and application screenshots will be added here.
-
-**Video:** [OpsAtlas Project Demonstration – MP4](#)
-
-The demonstration covers:
-
-1. Dashboard and team workspace.
-2. Service Registry.
-3. Engineering Knowledge and Runbooks.
-4. Operational Handovers.
-5. Incoming Engineer Acknowledgment.
-6. Audit History.
+- **Project:** OpsAtlas
+- **Category:** Full-stack web application / engineering operations
+- **Architecture:** JavaScript MERN modular monolith
+- **Purpose:** Independent software development technical assessment prototype
+- **Repository:** [github.com/DeepakDevkar/OpsAtlas](https://github.com/DeepakDevkar/OpsAtlas)
 
 ---
 
-# ⚙️ Development Scope & Limitations
-
-OpsAtlas is a fictional engineering-operations assessment prototype.
-
-The current MVP focuses on service ownership, technical knowledge and operational handover workflows.
-
-The following capabilities are outside the current scope:
-
-- Enterprise SSO.
-- Direct AWS, Azure and GCP account integrations.
-- Real-time collaboration.
-- Advanced observability integrations.
-- External notification services.
-- AI-powered troubleshooting chatbot.
-- Production infrastructure automation.
-
-These capabilities may be considered in future development.
-
----
-
-# 🗺️ Future Enhancements
-
-Potential future improvements include:
-
-- Advanced service dependency visualization.
-- Runbook review reminders.
-- PDF handover report exports.
-- Enhanced dashboard analytics.
-- Search improvements.
-- Optional AI-assisted runbook summaries.
-- External engineering tool integrations.
-
----
-
-# 👨‍💻 Project Information
-
-**Project:** OpsAtlas  
-**Category:** Full-Stack Web Application / Engineering Operations  
-**Architecture:** MERN Modular Monolith  
-**Development:** JavaScript  
-**Purpose:** Software Developer Intern Technical Assessment
-
-**GitHub Repository:**
-
-[https://github.com/DeepakDevkar/OpsAtlas](https://github.com/DeepakDevkar/OpsAtlas)
-
----
-
-<p align="center">
-
-  **Built to make engineering knowledge accessible and operational handovers reliable.**
-
-  ### ⚡ OpsAtlas
-
-  *Centralize Knowledge. Simplify Operations. Maintain Continuity.*
-
-</p>
+<div align="center">
+  <h3>⚡ OpsAtlas</h3>
+  <p><strong>Organize Services. Preserve Knowledge. Simplify Handovers.</strong></p>
+  <sub>Independent assessment prototype built with the MERN stack.</sub>
+</div>
