@@ -361,7 +361,7 @@ Run the complete acceptance verification suite:
 npm run verify:acceptance
 ```
 
-Build the frontend production bundle separately:
+Build the frontend production bundle:
 
 ```bash
 npm run build
