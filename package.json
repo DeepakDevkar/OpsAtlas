@@ -1,0 +1,22 @@
+{
+  "name": "opsatlas",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev": "concurrently -n frontend,backend -c cyan,yellow \"npm run dev --workspace frontend\" \"npm run dev --workspace backend\"",
+    "build": "npm run build --workspace frontend",
+    "lint": "npm run lint --workspace frontend && npm run lint --workspace backend",
+    "format": "prettier --write \"**/*.{js,jsx,json,css,md,yml,yaml}\"",
+    "verify:foundation": "npm run lint && npm run build && npm run test --workspace backend",
+    "verify:auth": "npm run lint && npm run build && npm run test:auth --workspace backend",
+    "verify:knowledge": "npm run lint && npm run build && npm run test:knowledge --workspace backend",
+    "verify:handovers": "npm run lint && npm run build && npm run test:handovers --workspace backend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "prettier": "^3.4.2"
+  }
+}
